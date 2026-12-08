@@ -1,10 +1,10 @@
 # 2 · Industry Risk Snapshot
 
-> Điền theo [Bước 1–2](../docs/03-industry-snapshot.md). Ngành ghi ở mục 1 của [README](../README.md). Mỗi dòng có **đánh giá** và **lý do**.
+> Ngành: Giáo dục / AI tutor (xem mục 1 của [README](../README.md)).
 
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | **Học sinh, sinh viên:** mất cơ hội (điểm, bằng cấp, suất đại học, việc làm) khi AI chấm hoặc dự đoán điểm sai; bị gắn nhãn "nguy cơ cao" hoặc "gian lận" gây tổn hại phẩm giá; học sai kiến thức khi AI tutor bịa; lệ thuộc AI làm yếu kỹ năng tự học; lộ dữ liệu của trẻ vị thành niên.<br>**Nhóm yếu thế** (thiểu số, thu nhập thấp, người viết bằng ngoại ngữ, người khuyết tật): bị lệch nhiều hơn khi mô hình học từ dữ liệu lịch sử.<br>**Giáo viên:** tin theo gợi ý của AI, tốn công xử lý khiếu nại.<br>**Phụ huynh, gia đình** (không dùng sản phẩm): chịu hậu quả tài chính và tinh thần khi con mất cơ hội.<br>**Trường, cơ quan quản lý:** rủi ro pháp lý, mất niềm tin công chúng. |
+| 2. Mức độ high stakes | **Cao.** AI có thể tham gia quyết định điểm, xét tốt nghiệp, kỷ luật học vụ, tức chạm thẳng quyền học tập và cơ hội việc làm. Người học phần lớn trẻ, ở thế yếu so với trường, thường không biết thuật toán tính gì nên khó phản đối. Hậu quả lỡ một kỳ tuyển sinh hay một suất tuyển dụng khó đảo ngược. Theo tài liệu môn học (QĐ 33/2026, slide trang 34), giáo dục nằm trong 6 lĩnh vực có hệ thống AI rủi ro cao. Mức này không áp cho mọi công cụ: chatbot luyện tập không tính điểm thì rủi ro thấp hơn. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Dữ liệu của trẻ vị thành niên; điểm số, học bạ, hồ sơ kỷ luật, chuyên cần; chủng tộc, dân tộc, giới tính; hoàn cảnh kinh tế (ví dụ diện được hỗ trợ bữa trưa); tình trạng khuyết tật, sức khỏe tâm lý; sinh trắc học (khuôn mặt, giọng nói, ánh mắt khi giám sát thi); vị trí, địa chỉ IP; hành vi trên mạng (lịch sử gõ phím, lịch sử duyệt web, log hội thoại với AI tutor). Lý do cần bảo vệ: lộ hoặc dùng sai mục đích có thể theo người học nhiều năm. |
+| 4. Nhu cầu human review | **Cao đối với mọi quyết định bất lợi.**<br>**Trước khi dùng:** nhà trường và chuyên gia kiểm định tỷ lệ sai theo từng nhóm người học.<br>**Trước khi quyết định có hiệu lực:** giáo viên hoặc hội đồng học vụ đọc bài làm và bằng chứng gốc trước khi hạ điểm, cáo buộc gian lận hay gắn nhãn nguy cơ; có thời gian, có thông tin và có quyền gạt kết quả AI, phải ghi lý do. Điểm số AI không được là bằng chứng duy nhất.<br>**Sau quyết định:** người học được biết AI đã tham gia và có kênh khiếu nại do người xử lý, có hạn trả lời.<br>**Định kỳ mỗi học kỳ:** rà tỷ lệ gạt và tỷ lệ sai theo nhóm. Với câu trả lời của AI tutor, giáo viên kiểm mẫu hội thoại và có nút chuyển sang người thật. |
